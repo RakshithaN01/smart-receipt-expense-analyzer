@@ -1,0 +1,1 @@
+// kept minimal; auth handled in hook
